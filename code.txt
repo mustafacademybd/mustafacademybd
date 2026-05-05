@@ -1,4 +1,4 @@
-<p><!DOCTYPE html>
+<!DOCTYPE html>
   <html lang="bn">
   <head>
       <meta charset="UTF-8">
@@ -1652,4 +1652,4 @@
           height: 100%;
           object-fit: cover;
       }
-      </style></p>
+      </style>
